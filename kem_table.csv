@@ -1,0 +1,7 @@
+Algorithm,keygen median (ms),keygen IQR (ms),encapsulate median (ms),encapsulate IQR (ms),decapsulate median (ms),decapsulate IQR (ms)
+RSA-OAEP-3072,595,581,0.374,0.00617,12.0,4.00
+RSA-OAEP-7680,34100,36000,0.737,0.0117,88.5,1.68
+ECDH-P-256,0.471,0.00267,0.945,0.0116,0.463,0.00330
+ECDH-P-384,1.05,0.0203,2.10,0.0352,1.04,0.0150
+ECDH-P-521,1.93,0.0352,3.90,0.117,1.93,0.0487
+X25519,0.0239,0.00110,0.0824,0.00340,0.0541,0.00217
